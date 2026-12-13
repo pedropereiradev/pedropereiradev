@@ -1,44 +1,43 @@
-# Hi, I'm Pedro Pereira! 👋
-## Backend Software Engineer
+# Pedro Pereira
 
-I am a developer focused on **Backend**, with experience in technical leadership. Currently, I work as a Software Engineer at **Controlle**, building microservices and financial solutions.
+**Backend Software Engineer** building distributed payment systems, billing engines, and financial infrastructure in B2B SaaS & Fintech.
 
-My passion is building scalable systems, optimizing performance (**Node.js, Bun & Go**), and designing resilient architectures.
-
----
-
-### 🛠️ Tech Stack
-
-**Languages & Runtimes:**
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000?style=for-the-badge&logo=bun&logoColor=white)
-
-**Frameworks & Libs:**
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Infra & Databases:**
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+Currently at **Controlle** (35+ microservice financial management platform), working across payment gateways, event-driven workflows, and PostgreSQL performance. Outside of work, I build and operate production SaaS/ERP products in **Go**.
 
 ---
 
-### 🚀 Career Highlights
+### Selected Impact
 
-* **High Performance:** Developed ecosystems using **Bun** and **Elysia**, outperforming traditional Node.js for critical services.
-* **Architecture:** Led the transformation of a monolithic service into a scalable **APIaaS**.
-* **Code Quality:** Implemented CI/CD pipelines and testing culture, raising test coverage.
+- **Payments & Billing Infrastructure:** Built and evolved Billing V2 across microservices (digital sub-accounts, PIX/boleto/credit card, installments, scheduled transfers, versioned JSONB fee rules) with hybrid HTTP + RabbitMQ ledger sync.
+- **Payment Reliability:** Implemented end-to-end `Idempotency-Key` guards (`claim/replay/conflict`) and webhook deduplication, eliminating duplicate charges and retry race conditions.
+- **Recurring Subscriptions:** Architected (via cross-service RFCs) and shipped the migration to native recurring subscriptions across 6 microservices.
+- **PostgreSQL Performance:** Cut annual cash-flow report latency by **67%** (`19.8s → 6.6s`; up to `9.6x` faster on sparse periods) through SQL decomposition, `O(1)` in-memory indexing, query parallelization, and pool tuning.
+- **Fintech APIaaS & Escrow:** Previously helped restructure an automotive fintech platform into an APIaaS and built an automated vehicle-sale escrow service (Bun, Elysia, RabbitMQ/BullMQ, AWS Lambda).
 
 ---
 
-### 📫 Contact
+### Building in Production (Go)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pedropereiradev)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devpereirapedro@gmail.com)
+- **Arch Office** — B2B management SaaS for architecture studios (pricing/quoting engine, project hours & cost tracking). Built with **Go** (`Gin`, `pgx`, `sqlc`, `goose`), PostgreSQL 16, GCS, and React 19 + TanStack.
+- **Matearia Pereira** — Internal operations & financial ERP (purchasing, inventory/lot allocation, costing). Built with **Go** (`Huma` + OpenAPI codegen, `pgx`, `sqlc`), PostgreSQL 16, and React/TypeScript.
+
+---
+
+### Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Core Backend (Daily)** | TypeScript, Node.js, NestJS, Express, Bun, Elysia |
+| **Production Side Projects** | Go (`Gin`, `Huma`, `pgx`, `sqlc`, `goose`), React, TanStack, Next.js |
+| **Data & Messaging** | PostgreSQL *(raw SQL & query tuning)*, Redis, RabbitMQ, BullMQ, MongoDB |
+| **Cloud & Infra** | Docker, Kubernetes (GKE), GCP, AWS (Lambda, SES), GitLab CI, GitHub Actions, Grafana, Prometheus |
+| **Domain** | Payment Gateways (PIX, Boleto, Cards), Idempotency, Webhooks, Subscriptions, Split/Escrow, RFCs & System Design |
+
+---
+
+### Connect
+
+[![Website](https://img.shields.io/badge/pedropereira.dev-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://pedropereira.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pedropereiradev)
+[![X](https://img.shields.io/badge/@pedropereiradev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/pedropereiradev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:devpereirapedro@gmail.com)
